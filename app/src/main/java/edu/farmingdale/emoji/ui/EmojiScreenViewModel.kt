@@ -1,4 +1,4 @@
-package edu.farmingdale.datastoredemo.ui
+package edu.farmingdale.emoji.ui
 
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.ViewModelProvider
@@ -6,9 +6,9 @@ import androidx.lifecycle.ViewModelProvider.AndroidViewModelFactory.Companion.AP
 import androidx.lifecycle.viewModelScope
 import androidx.lifecycle.viewmodel.initializer
 import androidx.lifecycle.viewmodel.viewModelFactory
-import edu.farmingdale.datastoredemo.R
-import edu.farmingdale.datastoredemo.EmojiReleaseApplication
-import edu.farmingdale.datastoredemo.data.local.UserPreferencesRepository
+import edu.farmingdale.emoji.R
+import edu.farmingdale.emoji.EmojiReleaseApplication
+import edu.farmingdale.emoji.data.local.UserPreferencesRepository
 import kotlinx.coroutines.flow.SharingStarted
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.map

@@ -1,5 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
 
-    <style name="Theme.DataStoreDemo" parent="android:Theme.Material.Light.NoActionBar" />
+    <!-- App theme used by AndroidManifest -->
+    <style name="Theme.Emoji" parent="@android:style/Theme.Material.Light.NoActionBar">
+        <!-- You can customize colors later; this is enough to compile -->
+    </style>
+
 </resources>

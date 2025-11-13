@@ -1,4 +1,4 @@
-package edu.farmingdale.datastoredemo
+package edu.farmingdale.emoji
 
 import org.junit.Test
 

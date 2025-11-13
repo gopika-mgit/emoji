@@ -1,5 +1,5 @@
 
-package edu.farmingdale.datastoredemo.data.local
+package edu.farmingdale.emoji.data.local
 
 import android.util.Log
 import androidx.datastore.core.DataStore

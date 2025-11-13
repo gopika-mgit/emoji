@@ -1,11 +1,11 @@
-package edu.farmingdale.datastoredemo
+package edu.farmingdale.emoji
 
 import android.app.Application
 import android.content.Context
 import androidx.datastore.core.DataStore
 import androidx.datastore.preferences.core.Preferences
 import androidx.datastore.preferences.preferencesDataStore
-import edu.farmingdale.datastoredemo.data.local.UserPreferencesRepository
+import edu.farmingdale.emoji.data.local.UserPreferencesRepository
 
 
 private const val LAYOUT_PREFERENCE_NAME = "layout_preferences"

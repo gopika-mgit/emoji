@@ -1,4 +1,4 @@
-package edu.farmingdale.datastoredemo.data.local
+package edu.farmingdale.emoji.data.local
 
 /*
  * Set data for Android Release Emoji name
